@@ -12,17 +12,9 @@ My research interests lie at the intersection of **epigenetics**, **DNA methylat
 
 ---
 
-## 🧬 Featured Research Project — LncOmicsScope
+## 🧬 Current Research
 
-**LncOmicsScope** is an actively developed bioinformatics research framework for reproducible **transcriptomic and epigenomic analyses** across organisms and experimental conditions.
-
-- **Inclusive transcript investigation:** evidence-based evaluation of lncRNAs and potentially informative transcripts associated with pseudogenes, transposable elements, and ambiguous RNA annotations.
-- **Transcript-level analysis:** RNA-seq processing, transcript discovery and qualification, expression analysis, and differential expression.
-- **Functional and epigenomic research:** RNA sequence/structure features, independent DNA methylation analysis, and optional evidence-supported multi-omics integration.
-- **Scientific reproducibility:** explicit provenance, resource and reference checks, automated tests, and independently reviewable qualification criteria.
-- **AI-assisted research:** AI coding assistants support development, rigorous testing, and code review; a controlled natural-language workflow interface is a planned research objective.
-
-*Research status: components are under ongoing development and scientific qualification. The source repository is currently private; engineering tests do not substitute for biological validation.*
+I am developing **LncOmicsScope**, an independent research project in computational genomics and reproducible bioinformatics. Further technical details will be shared when appropriate.
 
 ---
 
@@ -127,19 +119,9 @@ https://www.webofscience.com/wos/author/record/AAE-5578-2021
 
 ---
 
-## 🔬 Current Development Priorities
-
-- Scientific qualification and independent verification of LncOmicsScope
-- Inclusive transcript discovery and transcript-level differential expression
-- Functional RNA-feature analysis and DNA methylation workflows
-- Adversarial testing, evidence provenance, and reproducible reporting
-- Controlled AI-assisted research workflow operation
-
----
-
 ## 🌱 Current Focus
 
-Developing and scientifically validating LncOmicsScope, with an emphasis on evidence-driven genomics, transparent provenance, and research reproducibility. Interested in research collaborations and postdoctoral opportunities in computational genomics, epigenetics, functional genomics, and transcriptomics.
+Advancing research in computational genomics, epigenetics, and reproducible bioinformatics. Interested in scientific collaborations and postdoctoral opportunities in computational genomics, epigenetics, functional genomics, and transcriptomics.
 
 ---
 
