@@ -66,8 +66,8 @@ Reviewer for international peer-reviewed journals in **epigenetics, plant molecu
 
 - **Frontiers in Plant Science** (2026)
 - **Frontiers in Sustainable Food Systems** (2025)
-- **BMC Plant Biology** (2021, 2025)
 - **Plant Physiology and Biochemistry (Elsevier)** (2023, 2025)
+- **BMC Plant Biology** (2021, 2025)
 - **JSM Environmental Science and Ecology** (2021)
 
 🔗 **Reviewer Profile (Web of Science):**  
