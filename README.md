@@ -4,7 +4,7 @@
 
 # Hi, I'm Nehal Sallam 👋
 
-**PhD in Genetics | Independent Researcher | Epigenetics & Bioinformatics**
+**PhD in Genetics | Epigenetics | Computational Genomics & Bioinformatics**
 
 I am a molecular geneticist with a PhD in Genetics, specialising in **epigenetics**, **DNA methylation**, and **transcriptomics**. My research combines molecular biology and computational approaches to investigate epigenetic regulation, gene expression, and genome-wide DNA methylation through transcriptomic and bisulfite sequencing analyses.
 
@@ -14,7 +14,7 @@ My research interests lie at the intersection of **epigenetics**, **DNA methylat
 
 ## 🧬 Current Research
 
-I am developing **LncOmicsScope**, an independent research project in computational genomics and reproducible bioinformatics. Further technical details will be shared when appropriate.
+I am developing **LncOmicsScope**, a research project in computational genomics and reproducible bioinformatics. Further technical details will be shared following scientific validation and publication.
 
 ---
 
@@ -59,6 +59,7 @@ https://doi.org/10.20546/ijcmas.2019.808.294
 https://doi.org/10.21608/ASEJAIQJSAE.2024.360051
 
 ---
+
 ## 📝 Peer Review Activities
 
 Reviewer for international peer-reviewed journals in **epigenetics, plant molecular biology, genetics, and plant science**.
@@ -73,6 +74,7 @@ Reviewer for international peer-reviewed journals in **epigenetics, plant molecu
 https://www.webofscience.com/wos/author/record/AAE-5578-2021
 
 ---
+
 ## 🔬 Research Interests
 
 - Epigenetics
@@ -121,7 +123,7 @@ https://www.webofscience.com/wos/author/record/AAE-5578-2021
 
 ## 🌱 Current Focus
 
-Advancing research in computational genomics, epigenetics, and reproducible bioinformatics. Interested in scientific collaborations and postdoctoral opportunities in computational genomics, epigenetics, functional genomics, and transcriptomics.
+Advancing research in computational genomics, epigenetics, and reproducible bioinformatics, with a focus on developing rigorous computational methodologies and interdisciplinary scientific collaboration.
 
 ---
 
