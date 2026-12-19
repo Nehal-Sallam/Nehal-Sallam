@@ -54,7 +54,7 @@ https://doi.org/10.20546/ijcmas.2019.808.294
 
 ### Gene Expression Analysis of *TaDREB1* in Egyptian Wheat (*Triticum aestivum*) Cultivars under Drought Stress
 
-**Sallam, N., Moussa, M., et al. (2024).**  
+**Shakam, H. M., Elmaghraby, A. M., Ebaid, M., & Sallam, N. (2024).**  
 *Alexandria Science Exchange Journal.*  
 https://doi.org/10.21608/ASEJAIQJSAE.2024.360051
 
